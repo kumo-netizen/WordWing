@@ -1,0 +1,16 @@
+{
+  "id":"./",
+  "scope":"./",
+  "start_url":"./",
+  "name":"WordWing 單字飛行室",
+  "short_name":"WordWing",
+  "lang":"zh-Hant",
+  "display":"standalone",
+  "background_color":"#f7f8fb",
+  "theme_color":"#6852d8",
+  "icons":[
+    {"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},
+    {"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
